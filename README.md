@@ -67,7 +67,28 @@ Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath f
 
 **Overlapping windows of consecutive scans + spatially overlapping revisits.** Hierarchical bundle adjustment jointly refines poses using current MLS geometry only, improving local consistency without adding further ALS constraints.
 
-[![Hierarchical smoothing graph — click for video](assets/smoothing_graph.gif)](assets/smoothing_graph.mp4)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="assets/smoothing_graph.mp4">
+        <img src="assets/smoothing_graph.gif"
+             alt="Backpack MLS data collection"
+             width="400" height="225">
+      </a>
+      <br>
+      <b>Hierarchical smoothing cloud</b>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/smoothing_graph.mp4">
+        <img src="assets/smoothing_graph.gif"
+             alt="Aggressive motion"
+             width="400" height="225">
+      </a>
+      <br>
+      <b>Hierarchical smoothing graph</b>
+    </td>
+  </tr>
+</table>
 
 **Before → after smoothing:** forest geometry (top) and trajectory graph (bottom).
 
