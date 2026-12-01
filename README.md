@@ -35,8 +35,6 @@ Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath f
   </tr>
 </table>
 
-[![Backpack MLS data collection in the forest — click for video](assets/data_collection.gif)](assets/data_collection.mp4)
-
 ## 2. Online filtering: Dual-LIO + ALS 
 
 **Scan-to-map + map-to-scan** planar residuals, kept as separate constraints with their own geometric uncertainty weights. Sparse ALS priors constrain global drift directly, without tree-landmark extraction.
