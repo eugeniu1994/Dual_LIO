@@ -66,9 +66,9 @@ An example of integrating the prior ALS map (grey), the GNSS is shown in red
 <table>
   <tr>
     <td align="center" width="100%">
-      <a href="assets/BA_output.gif">
-        <img src="assets/BA_output.gif"
-             alt="Backpack MLS data collection"
+      <a href="assets/ALS_integration.gif">
+        <img src="assets/ALS_integration.gif"
+             alt="ALS_integration"
              width="auto" height="auto">
       </a>
       <br>
