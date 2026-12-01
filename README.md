@@ -39,12 +39,29 @@ Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath f
 
 **Scan-to-map + map-to-scan** planar residuals, kept as separate constraints with their own geometric uncertainty weights. Sparse ALS priors constrain global drift directly, without tree-landmark extraction.
 
-[![Online trajectory estimation and forest mapping — click for video](assets/online_filtering.gif)](assets/online_filtering.mp4)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="assets/online_filtering">
+        <img src="assets/online_filtering.gif"
+             alt="Backpack MLS data collection"
+             width="400" height="225">
+      </a>
+      <br>
+      <b>Online trajectory estimation and forest mapping</b>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/online_filtering">
+        <img src="assets/demo_trees.gif"
+             alt="Aggressive motion"
+             width="400" height="225">
+      </a>
+      <br>
+      <b>Tree landmark example</b>
+    </td>
+  </tr>
+</table>
 
-[Filtering overview](assets/filtering_overview.mp4) · [Reconstructed forest](assets/forest_map.mp4)
-
-### Demo tree landmarks
-[![Aggresive motion ](assets/demo_trees.gif)]()
 
 ## 3. Hierarchical BA smoothing
 
