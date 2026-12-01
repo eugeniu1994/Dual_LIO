@@ -13,15 +13,17 @@
 Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath forest canopies. 
 
 [![Backpack MLS data collection in the forest — click for video](assets/data_collection.gif)](assets/data_collection.mp4)
-[![Aggresive motion ](assets/demo_trees.gif)](assets/data_collection.mp4)
 
-## 2. Online filtering: Dual-LIO + ALS
+## 2. Online filtering: Dual-LIO + ALS 
 
 **Scan-to-map + map-to-scan** planar residuals, kept as separate constraints with their own geometric uncertainty weights. Sparse ALS priors constrain global drift directly, without tree-landmark extraction.
 
 [![Online trajectory estimation and forest mapping — click for video](assets/online_filtering.gif)](assets/online_filtering.mp4)
 
 [Filtering overview](assets/filtering_overview.mp4) · [Reconstructed forest](assets/forest_map.mp4)
+
+### Demo tree landmarks
+[![Aggresive motion ](assets/demo_trees.gif)]()
 
 ## 3. Hierarchical BA smoothing
 
