@@ -10,9 +10,10 @@
 
 ## 1. Forest data collection
 
-Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath forest canopies. Georeferenced airborne laser scanning (ALS) provides the prior map.
+Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath forest canopies. 
 
 [![Backpack MLS data collection in the forest — click for video](assets/data_collection.gif)](assets/data_collection.mp4)
+[![Aggresive motion ](assets/demo_trees.gif)](assets/data_collection.mp4)
 
 ## 2. Online filtering: Dual-LIO + ALS
 
