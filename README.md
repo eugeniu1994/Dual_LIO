@@ -4,7 +4,7 @@
 
 **Globally Accurate and Locally Consistent Forest Mapping through Dual-Registration LiDAR-Inertial Odometry, ALS Fusion, and Hierarchical Smoothing**
 
-**Dual registration · ALS global anchoring · MLS-only hierarchical smoothing · No explicit tree landmarks**
+**Dual registration · ALS global anchoring · MLS-only hierarchical smoothing · test tree landmarks**
 
 [![Graphical abstract: acquisition, online filtering, and hierarchical smoothing](assets/graphical_abstract.png)](assets/Abstract_updated.pdf)
 
