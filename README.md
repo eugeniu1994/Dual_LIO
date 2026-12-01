@@ -62,6 +62,21 @@ Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath f
   </tr>
 </table>
 
+An example of integrating the prior ALS map (grey), the GNSS is shown in red
+<table>
+  <tr>
+    <td align="center" width="100%">
+      <a href="assets/BA_output.gif">
+        <img src="assets/BA_output.gif"
+             alt="Backpack MLS data collection"
+             width="auto" height="auto">
+      </a>
+      <br>
+      <b>ALS integration (gray) example</b>
+    </td>
+  </tr>
+</table>
+
 
 ## 3. Hierarchical BA smoothing
 
