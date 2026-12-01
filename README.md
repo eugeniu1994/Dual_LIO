@@ -12,6 +12,29 @@
 
 Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath forest canopies. 
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="assets/data_collection.mp4">
+        <img src="assets/data_collection.gif"
+             alt="Backpack MLS data collection"
+             width="400" height="225">
+      </a>
+      <br>
+      <b>Backpack data collection</b>
+    </td>
+    <td align="center" width="50%">
+      <a href="assets/data_collection.mp4">
+        <img src="assets/demo_trees.gif"
+             alt="Aggressive motion"
+             width="400" height="225">
+      </a>
+      <br>
+      <b>Aggressive motion</b>
+    </td>
+  </tr>
+</table>
+
 [![Backpack MLS data collection in the forest — click for video](assets/data_collection.gif)](assets/data_collection.mp4)
 
 ## 2. Online filtering: Dual-LIO + ALS 
