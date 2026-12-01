@@ -70,7 +70,7 @@ Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath f
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="assets/smoothing_graph.mp4">
+      <a href="assets/BA_output.gif">
         <img src="assets/BA_output.gif"
              alt="Backpack MLS data collection"
              width="auto" height="auto">
