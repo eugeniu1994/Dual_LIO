@@ -71,9 +71,9 @@ Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath f
   <tr>
     <td align="center" width="50%">
       <a href="assets/smoothing_graph.mp4">
-        <img src="assets/smoothing_graph.gif"
+        <img src="assets/BA_output.gif"
              alt="Backpack MLS data collection"
-             width="400" height="225">
+             width="auto" height="auto">
       </a>
       <br>
       <b>Hierarchical smoothing cloud</b>
@@ -82,7 +82,7 @@ Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath f
       <a href="assets/smoothing_graph.mp4">
         <img src="assets/smoothing_graph.gif"
              alt="Aggressive motion"
-             width="400" height="225">
+             width="auto" height="auto">
       </a>
       <br>
       <b>Hierarchical smoothing graph</b>
