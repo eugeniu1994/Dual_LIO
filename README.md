@@ -24,8 +24,8 @@ Car-mounted and backpack mobile laser scanning (MLS): **LiDAR + IMU**, beneath f
       <b>Backpack data collection</b>
     </td>
     <td align="center" width="50%">
-      <a href="assets/data_collection.mp4">
-        <img src="assets/demo_trees.gif"
+      <a href="assets/x_phone.mp4">
+        <img src="assets/x_phone.gif"
              alt="Aggressive motion"
              width="400" height="225">
       </a>
