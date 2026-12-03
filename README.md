@@ -209,6 +209,8 @@ catkin_make -DCATKIN_WHITELIST_PACKAGES="map_lio" -DUSE_ALS=OFF
 catkin_make -DCATKIN_WHITELIST_PACKAGES="map_lio" -DUSE_ALS=ON
 ```
 
+For BA smoothing, enable the BUILD_SMOOTHING flag
+
 ## 📦 Dataset  
 Download the toy example ROS bag dataset for quick testing:  
 🔗 [Toy Example ROS Bag]( https://drive.google.com/file/d/1uCoBnLeaZuqW00wt41YLrFWCleYauWaX/view?usp=sharing )
