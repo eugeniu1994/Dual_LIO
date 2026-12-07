@@ -1,0 +1,80 @@
+
+
+
+hba:
+  
+  trajectory: "MLS.txt"      
+  scan_dir: "Hesai_body"      
+  output_name: "BA_MLS.txt"   
+  work_dir: "hba_work"         
+  test_noise_level: -1 # 5 # -1        # -1 off,    0..6 perturbs the input (0.01..0.25 m, 0.1..4 deg) 
+
+  use_hierarchy: true         # false: one BA over all scans - big dataset this will crash if false
+  outer_iterations: 20      #   reassociates points with upd poses
+  coarse_iterations: 5        #Not tested,  the first N iterations use voxels x coarse_voxel_scale (bigger capture range)
+  coarse_voxel_scale: 2.0     # 0 coarse iterations = not used 
+
+  converge_trans: 0.005       #stop if below this m
+  converge_rot_deg: 0.02      #early stop of below this deg
+
+  num_threads: 4              
+  verbose: true
+
+
+  # voxelization
+  mode: "cluster"             # "cluster" | ///// "first_point"
+  min_range: 1.0              
+  max_range: 50.0
+
+  ba_voxel: 1.0               # map voxel at l0, it should grow by voxel_scale -, test the grow
+  submap_leaf: 0.5            # to voxelize the combined submaps
+  voxel_scale: 1.1    #this one is increasing the voxel leaf at higher levels,  set to 1.0 in the paper results 
+
+  cluster:
+    scan_leaf: 0.1                # the original scan downsampled at this rezol.
+    max_points_per_voxel_node: 5  # same for filtering stuff, max 5 poitns per voxel
+    min_points_per_voxel: 10
+
+  first_point:
+    leaf: 0.5                     # level-0 map voxel ->> one point per scan per voxel
+    min_points_per_voxel: 5       #  minimum number of scans seeing the voxel
+
+  min_nodes_per_voxel: 2
+  max_nodes_per_voxel: 64
+
+
+
+  #  window BA stuff--------------------------sss
+  factor: "p2plane"          #"p2plane"  var = lambda_min + point_var   exactly from the filtering sol
+                              # "eigen":   var = plane_sigma^2 (fixed)    ->  test like BALM N*lambda_min cost
+  p2plane_fixed_plane: false  # p2plane: true, keep the plane fixed when linearizing, like the filter.
+  ba_iterations: 50
+  use_levenberg:  false #  true         # false to test the Gauss-Newton
+  odom_sigma_rot: 1.0         # high uncertainty, for init odom, rad
+  odom_sigma_trans: 1.0      
+
+
+  # hierarchy 
+  num_levels: 4             # the number pf levels .  (in paper n-1) 3
+  window: 10
+  stride: 7                  
+  stop_size: 50               # stop when a level has <= this many nodes
+  top_pairwise: true          # at higher lever, perform pairwise BA,  due to memory it might fail otherwise, false fo joint BA
+
+  # loop windows 
+  loop_closures:  true  #        false #true
+  loop_max_level: 1
+  loop_radius: 2.0            # meter distance
+  max_loop_windows: 2000
+
+
+  #  final pose graph -
+  edge_sigma_rot: 0.005       # parent-child and loop edges 
+  edge_sigma_trans: 0.05      
+  pgo_iterations: 100
+
+
+  #  visualization 
+  visualize: true
+  show_submap_level: 1       
+  map_leaf: 0.2   #downsample before visualization, to speed up

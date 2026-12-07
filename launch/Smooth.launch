@@ -1,0 +1,14 @@
+<launch>
+
+    <arg name="rviz" default="true" />
+    <arg name="mode" default="cluster" /> 
+
+    <rosparam command="load" file="$(find map_lio)/config/hesai.yaml" />  
+    <rosparam command="load" file="$(find map_lio)/config/hba.yaml" />
+    <param name="hba/mode" value="$(arg mode)" />
+
+    <node pkg="map_lio" type="hba_smoother" name="hba_smoother" output="screen" required="true" />
+
+    <node if="$(arg rviz)" launch-prefix="nice" pkg="rviz" type="rviz" name="rviz"
+          args="-d $(find map_lio)/rviz_cfg/visualize.rviz" />
+</launch>

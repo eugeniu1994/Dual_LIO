@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<robot name="car">
+  <link name="car_model"> <!--MLS-->
+    <visual name="base_visual">
+      <!-- <origin xyz="0 1.0 -2.2" rpy="2.0944  0 0" /> -->
+
+
+      <origin xyz="0 0 0" rpy="0  0  0 " /> 
+
+      <geometry>
+        <mesh filename="package://map_lio/launch/car/model.dae" scale="1.5 1.5 1.5"/>
+      </geometry>
+    </visual>
+  </link>
+</robot>

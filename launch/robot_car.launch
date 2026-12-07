@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<launch>
+    <arg name="fixed_frame" default="MLS"/>
+    <!-- Transform: x y z qx qy qz qw -->
+    <arg name="transform" default="0 0 0 0 0 0 1"/>
+    
+    <!-- Transform from fixed_frame to the car model: x y z qx qy qz qw -->
+    <node pkg="tf2_ros"
+      type="static_transform_publisher"
+      name="car_model_transform"
+      args="$(arg transform) $(arg fixed_frame) car_model"/>
+
+    <!--robot car display -->
+        <arg name="gui" default="False"/>
+        <param name="use_gui" value="$(arg gui)"/>
+        <param name="robot_description" textfile="$(find map_lio)/launch/car/default_car_model.urdf"/>
+        <node pkg="joint_state_publisher" type="joint_state_publisher" name="joint_state_publisher"/>
+        <node pkg="robot_state_publisher" type="robot_state_publisher" name="robot_state_publisher"/>
+
+</launch> 
+
