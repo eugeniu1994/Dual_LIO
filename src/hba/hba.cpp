@@ -422,7 +422,7 @@ namespace hba
         p.max_points_per_voxel_node = config.max_points_per_voxel_node;
         p.min_points_per_voxel = config.min_points_per_voxel;
         p.submap_leaf = config.submap_leaf * scale;
-        p.submap_centroid = config.mode == VoxelMode::Cluster;
+        p.submap_centroid = config.mode == VoxelMode::Mean;
 
         if (config.mode == VoxelMode::FirstPoint && level == 0)
         {

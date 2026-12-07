@@ -12,13 +12,13 @@ namespace hba
 {
     enum class VoxelMode
     {
-        Cluster, // summarized as a cluster (mean + covariance). Submaps use centroids.
+        Mean, // summarized as a cluster (mean + covariance). Submaps use centroids.
         FirstPoint, //first point per leaf
     };
 
     struct Config //some default params.  this will be taken from the config file 
     {
-        VoxelMode mode = VoxelMode::Cluster;
+        VoxelMode mode = VoxelMode::Mean;
         double min_range = 1.0, max_range = 30.0; 
 
         double scan_leaf = 0.1;              

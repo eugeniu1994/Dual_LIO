@@ -22,7 +22,7 @@ hba:
 
 
   # voxelization
-  mode: "cluster"             # "cluster" | ///// "first_point"
+  mode: "mean"             # "mean" | ///// "first_point"
   min_range: 1.0              
   max_range: 50.0
 
@@ -30,7 +30,7 @@ hba:
   submap_leaf: 0.5            # to voxelize the combined submaps
   voxel_scale: 1.1    #this one is increasing the voxel leaf at higher levels,  set to 1.0 in the paper results 
 
-  cluster:
+  mean: #average of a voxel 
     scan_leaf: 0.1                # the original scan downsampled at this rezol.
     max_points_per_voxel_node: 5  # same for filtering stuff, max 5 poitns per voxel
     min_points_per_voxel: 10

@@ -27,20 +27,20 @@ namespace
     hba::Config loadConfig(const ros::NodeHandle &nh)
     {
         hba::Config c;
-        std::string mode = "cluster";
+        std::string mode = "mean";
         param(nh, "mode", mode);
-        if (mode == "cluster")
-            c.mode = hba::VoxelMode::Cluster;
+        if (mode == "mean")
+            c.mode = hba::VoxelMode::Mean;
         else if (mode == "first_point")
             c.mode = hba::VoxelMode::FirstPoint;
         else
-            throw std::invalid_argument("hba/mode must be 'cluster' or 'first_point', got '" + mode + "'");
+            throw std::invalid_argument("hba/mode must be 'clmeanuster' or 'first_point', got '" + mode + "'");
 
         param(nh, "min_range", c.min_range);
         param(nh, "max_range", c.max_range);
-        param(nh, "cluster/scan_leaf", c.scan_leaf);
-        param(nh, "cluster/max_points_per_voxel_node", c.max_points_per_voxel_node);
-        param(nh, "cluster/min_points_per_voxel", c.min_points_per_voxel);
+        param(nh, "mean/scan_leaf", c.scan_leaf);
+        param(nh, "mean/max_points_per_voxel_node", c.max_points_per_voxel_node);
+        param(nh, "mean/min_points_per_voxel", c.min_points_per_voxel);
         param(nh, "first_point/leaf", c.first_point_leaf);
         param(nh, "first_point/min_points_per_voxel", c.first_point_min_points);
         param(nh, "ba_voxel", c.ba_voxel);

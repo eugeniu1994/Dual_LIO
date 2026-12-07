@@ -1,7 +1,7 @@
 <launch>
 
     <arg name="rviz" default="true" />
-    <arg name="mode" default="cluster" /> 
+    <arg name="mode" default="mean" /> 
 
     <rosparam command="load" file="$(find map_lio)/config/hesai.yaml" />  
     <rosparam command="load" file="$(find map_lio)/config/hba.yaml" />
