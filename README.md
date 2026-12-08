@@ -2,6 +2,8 @@
 
 > Source code is being refactored and will be accordingly modified shortly
 
+> todo: add the clean Smoothing part
+
 ## Work in Progress
 This code was developed as part of the work for the paper:
 **Globally Accurate and Locally Consistent Forest Mapping through Dual-Registration LiDAR-Inertial Odometry, ALS Fusion, and Hierarchical Smoothing**

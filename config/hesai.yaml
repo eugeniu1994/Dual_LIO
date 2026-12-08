@@ -61,6 +61,7 @@ publish:
     
     #folder where traj and scans will be saved
     poseSavePath: "/home/eugeniu/zz_experiments/BA_tests/"
+    # poseSavePath: "/home/eugeniu/zz_experiments/BA_tests_bigger/"
 
     save_clouds_traj_name: "MLS.txt"  #  #means use the MLS traj from the file for georef.
     # save_clouds_traj_name: "BA_MLS.txt"

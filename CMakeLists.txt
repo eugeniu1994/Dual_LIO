@@ -118,7 +118,7 @@ target_link_libraries(estimate_map ${TARGET_LINK_LIBS})
 
 if(BUILD_SMOOTHING)
     message(STATUS "Build smoothing module")
-       add_executable(hba_smoother src/hba/hba_node.cpp src/hba/hba.cpp src/hba/voxel_plane_factor.cpp src/hba/visualizer.cpp src/utils.cpp)
-    target_link_libraries(hba_smoother ${TARGET_LINK_LIBS} stdc++fs)
+    
+    #to be added 
 
 endif()
